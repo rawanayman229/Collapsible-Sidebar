@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapsible Sidebar</title>
+    <!-- Css External File -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+<!-- Toggle Button -->
+    <button id="toggle-btn" class="toggle-btn">
+    <i class="fas fa-bars"></i>
+    </button>
+
+<!-- Sidebar -->
+<aside id="sidebar" class="sidebar">
+    <div class="logo">MyLogo</div>
+    <ul class="menu">
+    <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+    <li><a href="#"><i class="fas fa-user"></i> Profile</a></li>
+    <li><a href="#"><i class="fa-solid fa-bell"></i> Notifications</a></li>
+    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+    <li><a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+    </ul>
+</aside>
+
+<!-- Overlay -->
+<div id="overlay" class="overlay"></div>
+
+<!-- Main Content -->
+<main class="content">
+    <h1>Collapsible Sidebar Demo</h1>
+    <p>Click the ☰ button to toggle the sidebar.</p>
+</main>
+
+<!-- JS External File -->
+<script src="script.js"></script>
+</body>
+</html>
